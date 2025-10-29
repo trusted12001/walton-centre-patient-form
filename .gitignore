@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# PHP / vendor (if used later)
+vendor/
+composer.lock
+
+# Env & cache
+.env
+lib/env.php
+/public/assets/.cache/
+/public/assets/*.map
+
+# IIS junk (if any)
+web.config.user
